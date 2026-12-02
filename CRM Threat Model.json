@@ -632,7 +632,7 @@
             "width": 200,
             "height": 100,
             "zIndex": 10,
-            "connector": "smooth",
+            "connector": "normal",
             "data": {
               "type": "tm.Flow",
               "name": "Authorized Cutomer Request",
